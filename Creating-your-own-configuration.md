@@ -20,7 +20,7 @@ This config object consists of the following properties:
         + `width` -- the default width of the SVG
     + `elements` -- an array of all elements in the config, see below for a more detailed breakdown of creating elements
 
-Each object in `config.svg.elements` is made up of the following properties:
+Each object in `config.svg.elements` is made up of standard [SVG properties](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute), however there are also a number of custom properties. Below is a list of the most common properties, along with _CardKit's_ custom properties:
 
 #### `name` (string)
 The name of the property, used when building the UI
@@ -41,6 +41,11 @@ The x and y positions, can be an integer (measured in pixels) or a string (e.g. 
 #### `draggable` (bool)
 Whether this element should be draggable
 **Options**: `true` or `false`
+
+### Element specific attributes
+
+#### *Image*: `preserveAspectRatio`
+Describes the aspect ratio of images, see [MDN](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio) for more details on this SVG property
 
 ## Creating a theme
 
