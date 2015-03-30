@@ -1,0 +1,3 @@
+# CardKit - Documentation Wiki
+
+> _CardKit_ is a flexible, open-source image editor for the web. A simple configuration object allows for you to easily template out images for creation without the need of specialist image software. _CardKit_ was originally built for newsrooms, but has many uses outside of that environment, including coupons, marketing, and watermarking.
