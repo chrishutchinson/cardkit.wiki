@@ -1,4 +1,4 @@
-_CardKit_ relies on [nodeJS](https://github.com/times/axisJS/wiki/About-Yeoman-and-%60generator-angular%60#installing-nodejs), [Grunt](http://gruntjs.com/getting-started), and [Bower](http://bower.io/#install-bower). Once you have those installed follow the below steps:
+_CardKit_ relies on [Node.js](https://nodejs.org/), [Grunt](http://gruntjs.com/getting-started), and [Bower](http://bower.io/#install-bower). Once you have those installed follow the below steps:
 
 - `$ git clone https://github.com/times/cardkit-v2`
 - `$ cd cardkit-v2`
