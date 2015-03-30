@@ -42,10 +42,26 @@ The x and y positions, can be an integer (measured in pixels) or a string (e.g. 
 Whether this element should be draggable
 **Options**: `true` or `false`
 
+#### `editable` (object)
+Tells _CardKit_ which attributes to make editable, defining the UI for this element. The property names for this object should correlate to the properties that define the element, and their values should be `true` if you want that property to be editable. There are a number of unique cases where you can provide other values to alter the UI output.
+
+##### `editable.fill` (string or boolean)
+`true`: Shows a text field
+`'picker'`: Presents a colour picker
+
+##### `editable.fontSize` (object)
+`{'Small (18px)': 18, 'Medium (26px)': 26, 'Large (32px)': 32, 'Extra Large (40px)': 40,}`: Shows a drop down list of the supplied options
+
+##### `editable.fontfamily` (object)
+See `editable.fontSize`
+
 ### Element specific attributes
 
-#### *Image*: `preserveAspectRatio`
+#### *Image*: `preserveAspectRatio` (string)
 Describes the aspect ratio of images, see [MDN](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio) for more details on this SVG property
+
+#### *Group*: `elements` (array)
+For `type: 'group'` elements, the `elements` property is a nested set of sub-elements that should exist within that group. This `elements` property works in the same way as the `config.svg.elements` property, as an array of element configuration objects.
 
 ## Creating a theme
 
@@ -68,4 +84,15 @@ These attributes can then be referenced in your `$scope.config` object in `app/s
         x: 50,
         y: 250,
         draggable: true,
+        editable: {
+            text: true,
+            fill: 'picker',
+            textAnchor: true,
+            fontSize: {
+                'Small (18px)': 18,
+                'Medium (26px)': 26,
+                'Large (32px)': 32,
+                'Extra Large (40px)': 40,
+            },
+        },
     }
