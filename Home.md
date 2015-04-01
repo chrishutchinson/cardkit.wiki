@@ -8,4 +8,4 @@
   1. [[Setting up a development environment]]
   1. [[Application structure]]
   1. [[Creating your own configuration]]
-1. [Changelog](https://github.com/times/axisJS/milestones?state=closed)
+1. [Changelog](https://github.com/times/cardkit/milestones?state=closed)
