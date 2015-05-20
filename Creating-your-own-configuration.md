@@ -1,4 +1,4 @@
-Great, you've forked and set up your own copy of _CardKit_, not it's time to create your own configuration.
+Great, you've forked and set up your own copy of _CardKit_, now it's time to create your own configuration.
 
 ## Defining your SVG elements
 First, you'll need to tell _CardKit_ which elements you want on your 'card': images, text, groups, shapes etc. To do this, edit `$scope.config` in `app/scripts/controllers/main.js`.
