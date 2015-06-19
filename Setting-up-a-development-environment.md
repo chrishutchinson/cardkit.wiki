@@ -8,7 +8,7 @@ This will allow you to serve the app locally and build a distributable version.
 
 ## Common tasks
 
-+ Run local development server on port 9001
++ Run local development server on port 9000
   + `$ grunt serve`
 + Build optimised version into `dist`
   + `$ grunt build`
