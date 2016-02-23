@@ -1,4 +1,7 @@
-_CardKit_ relies on [Node.js](https://nodejs.org/), [Grunt](http://gruntjs.com/getting-started), [Bower](http://bower.io/#install-bower) and [Compass](https://github.com/Compass/compass). Once you have those installed follow the below steps:
+_CardKit_ relies on [Node.js](https://nodejs.org/), [Grunt](http://gruntjs.com/getting-started), [Bower](http://bower.io/#install-bower) and [Compass](https://github.com/Compass/compass). You can install Node and add it to your path, then execute:
+- npm install -g bower compass grunt
+
+Once those core requirements are ready, run:
 
 - `$ git clone https://github.com/times/cardkit`
 - `$ cd cardkit`
