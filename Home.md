@@ -7,7 +7,7 @@
 1. [[What is CardKit?]]
 1. [[Changes from v1 to v2]]
 1. For developers
-  1. [[Setting up a development environment]]
-  1. [[Application structure]]
   1. [[Creating your own configuration]]
+  1. [[Application structure]]
+  1. [[Setting up a development environment]]
 1. [Changelog](https://github.com/times/cardkit/milestones?state=closed)
