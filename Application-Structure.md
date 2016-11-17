@@ -1,26 +1,15 @@
-+ `app/` -- main source code folder, served via `grunt serve`
-  + `scripts/`
-    + `controllers/`
-      + `main.js` -- main controller
-    + `directives/`
-      + `filleditor.js` -- directive for controlling the fill of an element
-      + `fixedscroll.js` -- directive for enabling fixed scroll on the Snap.svg element
-      + `fontfamilyeditor.js` -- directive for controlling the font family of an element
-      + `fontsizeeditor.js` -- directive for controlling the font size of an element
-      + `imageeditor.js` -- directive for controlling the image source of an element through a dropzone style image uploader
-      + `opacityeditor.js` -- directive for controlling the opacity of an element
-      + `sizeeditor.js` -- directive for controlling the size (height & width) of an element
-      + `snapsvg.js` -- directive for creating and drawing the Snap.svg element, handles all element changes
-      + `textanchoreditor.js` -- directive for controlling the text anchor (e.g. alignment) of an element
-      + `texteditor.js` -- directive for controlling the text value of an element
-    + `services/`
-      + `savesvgaspng.js` -- wraps the saveSvgAsPng library that converts our SVGs into a PNG for downloading
-      + `snapsvg.js` -- wraps the Snap.svg library for creating the SVG
-      + `themeconfigprovider.js` -- provider for the theme config from `/themes.config.json` (if file exists)
-    + `app.js` -- main module declaration; dependencies
-  + `styles/` -- contains all Sass files with all UI styling, broken out into component files
-  + `views/`
-    + `main.html` -- main UI view, uses directives to build custom UI based on config
-  + `index.html` -- wrapper page; loads dependencies
-+ `dist/` -- built versions of code via `grunt build`
-+ `test/` -- @TODO: automated testing specs and configuration; follows structure of `app/scripts/`
++ `src/` -- All core, unbuilt files
+  + `cardkit.js` -- The core CardKit library
+  + `demo-dom.js` -- A demonstration file used when `$ npm start` is run in a local environment
+  + `helpers.js` -- A helpers file that contains methods used across the app
+  + `index.html` -- A simple HTML file that is used when `$ npm start` is run in a local environment
+  + `renderers/` -- Contains all the renderers
+    + `dom/` -- All code for CardKitDOM
+      + `ui/` -- The React-based UI for CardKitDOM
+      + `dom.js` -- The base library for CardKitDOM
+      + `svgToImage.js` -- A helper library used for converting an SVG to an image in the browser
+    + `server/` -- All code for CardKitServer
+      + `server.js` -- The base library for CardKitServer
+    + `shared/` -- Code that is shared between the two bundled renderers
+      + `base.js` -- A file that provides base logic for all renderers. Can be use to create custom renderers
+      + `Card.js` -- A React component that renders the Card. Used for output in CardKitDOM, and for rendering to string in CardKitServer
