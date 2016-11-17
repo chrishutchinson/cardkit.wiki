@@ -1,19 +1,20 @@
-_CardKit_ relies on [Node.js](https://nodejs.org/), [Grunt](http://gruntjs.com/getting-started), [Bower](http://bower.io/#install-bower) and [Compass](https://github.com/Compass/compass). You can install Node and add it to your path, then execute:
-- `npm install -g bower compass grunt grunt-cli`
+Getting up and running with a development version of CardKit is simple.
 
-Once those core requirements are ready, run:
+- Clone this repository: `$ git clone https://github.com/times/cardkit`
+- Move into the directory: `$ cd cardkit`
+- Install `npm` dependencies: `$ npm install`
 
-- `$ git clone https://github.com/times/cardkit`
-- `$ cd cardkit`
-- `$ npm install && bower install`
-
-This will allow you to serve the app locally and build a distributable version.
+This will allow you to serve the base libraries locally.
 
 ## Common tasks
 
 + Run local development server on port 9000
-  + `$ grunt serve`
-+ Build optimised version into `dist`
-  + `$ grunt build`
+  + `$ npm start`
++ Build optimised versions of all output files
+  + `$ npm run dist`
++ Create documentation
+  + `$ npm run jsdoc`
++ Run unit tests
+  + `$ npm test`
 
 For more information, please see [[Application structure]].
