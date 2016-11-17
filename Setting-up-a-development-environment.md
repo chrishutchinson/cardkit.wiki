@@ -1,3 +1,5 @@
+*This guide is useful if you want to modify the core CardKit library, or find out more about how it works internally. If you want to build your own instance of CardKit, take a look at the `README` for example configurations for browsers (via `<script>` tag), browsers (via a bundler like Webpack or Browserify), and servers (via Node.js).*
+
 Getting up and running with a development version of CardKit is simple.
 
 - Clone this repository: `$ git clone https://github.com/times/cardkit`
