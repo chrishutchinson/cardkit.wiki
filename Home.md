@@ -5,6 +5,7 @@
 **This documentation is for CardKit v1 which is now deprecated. For up-to-date documentation on the latest release, CardKit 2, head [here](https://github.com/times/cardkit/wiki)**
 
 1. [[What is CardKit?]]
+1. [[Tutorial: Build with CardKit]]
 1. [[Changes from v1 to v2]]
 1. For developers
   1. [[Creating your own configuration]]
