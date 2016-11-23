@@ -30,7 +30,7 @@ In Terminal run the following command:
 
     $ yo cardkit
 
-A number of questions should appear, answer them in line. When it asks _Is this for use in the browser, or on a Node.js server?_, select **Server**. 
+A number of questions should appear, answer them in line. When it asks _Is this for use in the browser, or on a Node.js server?_, select **Browser**. 
 
 This should then copy the appropriate files into your current directory, and install the external dependencies required to get CardKit up-and-running.
 
