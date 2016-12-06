@@ -65,6 +65,9 @@ The line height of the text, defaults to the value of `fontSize`.
 #### *Text*: `useAsFilename` (bool)
 Uses the text value of this element as the filename when downloading.
 
+#### *Text*: `smartQuotes` (bool)
+Renders smart / curly quotes instead of straight quotes when set to `true`.
+
 #### *Image*: `preserveAspectRatio` (string)
 Describes the aspect ratio of images, see [MDN](https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/preserveAspectRatio) for more details on this SVG property
 
