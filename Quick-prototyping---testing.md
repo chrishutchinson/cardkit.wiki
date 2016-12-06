@@ -1,0 +1,1 @@
+To help you get a started, we've put together a simple [JSFiddle that contains everything you need to get started](https://jsfiddle.net/chrishutchinson/16tLs2ta/).
