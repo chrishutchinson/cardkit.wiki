@@ -59,8 +59,14 @@ Tells _CardKit_ which attributes to make editable, defining the UI for this elem
 
 ### Element specific attributes
 
+#### *Text*: `fontSize` (integer)
+The font size to use for this layer.
+
 #### *Text*: `lineHeight` (integer)
 The line height of the text, defaults to the value of `fontSize`.
+
+#### *Text*: `fontWeight` (string)
+Either the numeric value of the font weight (e.g. `'400'`) or the string representation (e.g. `'bold'`)
 
 #### *Text*: `useAsFilename` (bool)
 Uses the text value of this element as the filename when downloading.
